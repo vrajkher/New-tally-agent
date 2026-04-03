@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.log
+coverage/
+dashboard/dist/
+dashboard/node_modules/
+.neo4j/
