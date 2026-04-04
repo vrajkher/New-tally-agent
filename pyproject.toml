@@ -1,0 +1,15 @@
+[project]
+name = "open-claw"
+version = "0.1.0"
+description = "Open Claw - Accounting Entry System using Mirofish Agent Swarm Method"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.scripts]
+open-claw = "open_claw.main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["open_claw/tests"]
